@@ -1,5 +1,22 @@
 # Weather Agent 🌤️
 
+## About This Project
+
+This project was created as a practical exercise to explore and master the development of conversational AI agents using **AWS Strands SDK** and **AWS Bedrock models**. The implementation demonstrates LLM orchestration capabilities through a custom **Model Context Protocol (MCP)** server, where the Large Language Model autonomously decides when and how to use weather tools.
+
+Throughout development, multiple refactoring iterations were performed to ensure adherence to Python best practices, SOLID principles, and modern software architecture patterns. The comprehensive development guidelines documented in [AGENTS.md](AGENTS.md) served as our north star for maintaining code quality and professional standards.
+
+### AI-Assisted Development
+
+This codebase was developed leveraging AI assistance through AWS MCP servers integrated into VS Code:
+
+1. **strands-agents-mcp-server** - Providing direct access to StrandsAgents framework functionalities, templates, and development tools without manual coding overhead
+2. **awslabs.aws-documentation-mcp-server** - Offering real-time access to updated AWS documentation, code snippets, best practices, and service references
+
+This AI-assisted approach enabled rapid iteration, comprehensive error handling, and adherence to AWS and Python best practices throughout the development lifecycle.
+
+---
+
 A modern conversational AI weather agent built with Python 3.10+ using StrandsAgents framework and AWS Bedrock. Features LLM orchestration, real-time weather data via Open-Meteo API, and follows industry-standard SOLID principles.
 
 ## 🚀 Features

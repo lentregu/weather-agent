@@ -1,0 +1,34 @@
+{
+	"servers": {
+		"Weather Agent": {
+			"type": "stdio",
+			"command": "python",
+			"args": [
+				"mcp_servers/weather_server.py"
+			],
+			"cwd": "${workspaceFolder}",
+			"env": {
+				"PYTHONPATH": "${workspaceFolder}"
+			}
+		},
+		"AWS Strands": {
+			"type": "stdio", 
+			"command": "uvx",
+			"args": [
+				"strands-agents-mcp-server"
+			]
+		},
+		"AWS Documentation": {
+			"type": "stdio",
+			"command": "uvx", 
+			"env": {
+				"FASTMCP_LOG_LEVEL": "ERROR",
+				"AWS_DOCUMENTATION_PARTITION": "aws"
+			},
+			"args": [
+				"awslabs.aws-documentation-mcp-server@latest"
+			]
+		}
+	},
+	"inputs": []
+}
